@@ -2,7 +2,7 @@ Introduction
 ------------
 
 Welecome to the MagLiteS directory. This directory contains the tools for
-scheduling the Magellanic Satellites Survey (2016A-0366).
+scheduling the [Magellanic Satellites Survey (2016A-0366)](https://www.noao.edu/noaoprop/abstract.mpl?2017A-0260).
 
 Setup
 -----
@@ -17,8 +17,8 @@ This script should work with either bash (my favorite) or tcsh
 (default on observer2). If the script works, you should see '(maglites)'
 prepended to your prompt.
 
-Scheduling:
------------
+Scheduling
+----------
 You can schedule a full night using the 'schedule_nite' tool:
 ```
 schedule_night --help
