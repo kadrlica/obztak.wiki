@@ -96,9 +96,9 @@ mv 20170221 scripts/survey/
 chmod a-w scripts/survey/20170221
 ```
 To load a script into SISPI:
-1. "Load Exposure Script" 
-2. "Choose File" 
-3. "/usr/remote/user/DECamObserver/ExposureScripts/User_scripts/2016A-0366"
+1. Click "Load Exposure Script" 
+2. Select "Choose File" 
+3. Navigate to the directory `/usr/remote/user/DECamObserver/ExposureScripts/User_scripts/2016A-0366`
 4. Double click on the night and script that you want to load.
 
 You can keep any notes about observations under the 'notes' directory.
