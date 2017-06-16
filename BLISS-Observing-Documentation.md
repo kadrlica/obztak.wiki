@@ -3,7 +3,7 @@ Introduction
 
 Welcome to the observing documentation for the [Blanco Imaging of the Southern Sky (BLISS) Survey](https://www.noao.edu/noaoprop/abstract.mpl?2017A-0260).
 
-Setup:
+Setup
 ------
 To setup the BLISS observing tools, source the setup script:
 ```
@@ -15,7 +15,7 @@ This script should work with either bash (my favorite) or tcsh
 (default on observer2). If the script works, you should see '(bliss)'
 prepended to your prompt.
 
-Scheduling:
+Scheduling
 -----------
 You can schedule a full night using the `schedule_nite` tool:
 ```
@@ -56,6 +56,7 @@ generated the chunk.
 ```
 plot_json 20170208_06:00:00.json
 ```
+
 Observation
 -----------
 
@@ -74,7 +75,7 @@ To load a script into SISPI:
 
 You can keep any notes about observations under the 'notes' directory.
 
-Last Resort:
+Last Resort
 ------------
 
 If all else fails, there are a set of nightly backup scripts located in:
@@ -87,10 +88,10 @@ ls /user/DECamObserver/kadrlica/bliss/scripts/backup
 If something goes wrong with the scheduling, you can use these scripts
 as a last resort.
 
-Night summary:
+Night summary
 -------------
 
-Use the command plot_nightsum to produce some overivew plots at the 
+Use the command `plot_nightsum` to produce some overivew plots at the 
 end of the night.
 ```
 plot_nightsum -n 20170214
