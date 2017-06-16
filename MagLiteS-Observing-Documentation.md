@@ -1,15 +1,14 @@
 Introduction
 ------------
 
-Welecome to the MagLiteS directory. This directory contains the tools for
-scheduling the [Magellanic Satellites Survey (2016A-0366)](https://www.noao.edu/noaoprop/abstract.mpl?2017A-0260).
+Welcome to the observing documentation for the [Magellanic Satellites Survey (2016A-0366)](https://www.noao.edu/noaoprop/abstract.mpl?2016A-0366).
 
 Setup
 -----
 To setup the MagLiteS observing tools, source the setup script:
 ```
 ssh -X observer2
-cd /user/DECamObserver/kadrlica/bliss
+cd /user/DECamObserver/kadrlica/maglites
 source setup
 ```
 
