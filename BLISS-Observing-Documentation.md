@@ -17,7 +17,7 @@ prepended to your prompt.
 
 Scheduling
 -----------
-You can schedule a full night using the `schedule_nite` tool:
+You can schedule a full night using the `schedule_night` tool:
 ```
 schedule_night --help
 schedule_night -n 20170207 --mode bliss
