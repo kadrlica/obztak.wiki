@@ -1,4 +1,4 @@
 Welcome to the `obztak` wiki!
 
-* Documentation for MagLiteS.
-* Documentation for BLISS.
+* [Documentation for MagLiteS](wiki/BLISS-Observing-Documentation)
+* [Documentation for BLISS](wiki/MagLiteS-Observing-Documentation)
