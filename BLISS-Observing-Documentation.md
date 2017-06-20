@@ -3,7 +3,7 @@ Introduction
 
 Welcome to the observing documentation for the [Blanco Imaging of the Southern Sky (BLISS) Survey](https://www.noao.edu/noaoprop/abstract.mpl?2017A-0260).
 
-Setup
+Mountain Top Setup
 ------
 To setup the BLISS observing tools, source the setup script:
 ```
@@ -13,6 +13,18 @@ source setup
 ```
 This script should work with either bash (my favorite) or tcsh
 (default on observer2). If the script works, you should see '(bliss)'
+prepended to your prompt.
+
+FNAL Setup
+------
+To setup the BLISS observing tools, source the setup script:
+```
+kinit
+ssh -X fnaldecamobserver@decam-cr-01.fnal.gov
+cd /shared/bliss
+source setup
+```
+This script works only with bash (default on . If the script works, you should see '(bliss)'
 prepended to your prompt.
 
 Scheduling
@@ -28,6 +40,11 @@ json scripts, you can plot the results with the `plot_json` script:
 ```
 plot_json 20170207/*.json
 ```
+To create an animated gif called `20170207.gif`:
+```
+plot_json 20170207/*.json -o 20170207.gif
+```
+
 To reschedule a specific chunk of exposures, you can use the
 `schedule_chunk` script:
 ```
@@ -40,6 +57,8 @@ using `plot_json`
 ```
 plot_json 20170208_06:00:00.json
 ```
+
+
 When obztak schedules a chunk of exposures it checks the SISPI
 database to see what fields have already been observed. However, it
 does not have access to fields that are loaded on the SISPI queue but
