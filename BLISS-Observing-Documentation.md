@@ -3,8 +3,11 @@ Introduction
 
 Welcome to the observing documentation for the [Blanco Imaging of the Southern Sky (BLISS) Survey](https://www.noao.edu/noaoprop/abstract.mpl?2017A-0260).
 
-Mountain Top Setup
+Setup
 ------
+
+#### Mountain Top
+
 To setup the BLISS observing tools, source the setup script:
 ```
 ssh -X observer2
@@ -15,8 +18,8 @@ This script should work with either bash (my favorite) or tcsh
 (default on observer2). If the script works, you should see '(bliss)'
 prepended to your prompt.
 
-FNAL Setup
-------
+#### Fermilab Remote
+
 To setup the BLISS observing tools, source the setup script:
 ```
 kinit
@@ -24,7 +27,7 @@ ssh -X fnaldecamobserver@decam-cr-01.fnal.gov
 cd /shared/bliss
 source setup
 ```
-This script works only with bash (default on . If the script works, you should see '(bliss)'
+This script works with bash (default on the remote machines). If the script works, you should see '(bliss)'
 prepended to your prompt.
 
 Scheduling
