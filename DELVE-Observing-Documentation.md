@@ -4,65 +4,66 @@ Introduction
 Welcome to the DECam Local Volume Exploration Survey (DELVE) survey documentation. 
 This document contains instructions for scheduling DELVE (2019A-0305).
 
-Setup:
+Setup
 ------
-To setup the DELVE observing tools, source the setup script:
 
+To setup the DELVE observing tools, source the setup script:
+```
 > ssh -X observer2
 > cd /user/DECamObserver/kadrlica/delve
 > source setup
-
+```
 This script should work with either bash (my favorite) or tcsh
 (default on observer2). If the script works, you should see '(delve)'
 prepended to your prompt.
 
-Scheduling:
+Scheduling
 -----------
 
 You can schedule a full night using the 'schedule_night' tool:
-
+```
 > schedule_night --help
 > schedule_night -n 20190212
-
+```
 This should create a directory called '20190212', containing a set of
 json files in chunks of 60 minutes. Once you have generated a set of
 json scripts, you can plot the results with the 'plot_json' script:
-
+```
 > plot_json 20190212/*.json
-
+```
 You can use the '-o 20190212.gif' to plot faster and save the output to 
 an animated gif:
-
+```
 > plot_json 20190212/*.json -o 20190212.gif
-
+```
 To reschedule a specific chunk of exposures, you can use the
 'schedule_chunk' script:
-
+```
 > schedule_chunk --help
 > schedule_chunk --utc "2019/02/12 06:00:00"
-
+```
 This should produce a single json script spanning 1 hour starting at
 2018/07/22 06:00:00. Again, you can plot the results of this script
 using 'plot_json'
-
+```
 > plot_json 20190212_06:00:00.json
-
+```
 When obztak schedules a chunk of exposures it checks the SISPI
 database to see what fields have already been observed. However, it
 does not have access to fields that are loaded on the SISPI queue but
 have not been observed yet. To tell obztak to avoid scheduling
 exposures from a previous chunk, you can pass that chunk into
 'schedule_chunk':
-
+```
 > schedule_chunk --utc "2019/02/12 06:00:00" -c "20190212/20190212_05:08:30.json"
-
+```
 Here I have told obztak to avoid all fields that are in the
 20190212_05:08:30.json file. Plot the output of the new file
 20190212_06:00:00.json and see how it differs from the first time we
 generated the chunk.
-
+```
 > plot_json 20190212_06:00:00.json
-
+```
 --- Scheduling Modes --- 
 
 DELVE consists of three semi-independent observing programs:
@@ -71,14 +72,14 @@ DELVE consists of three semi-independent observing programs:
 * MC - A medium depth survey around the Magellanic Clouds.
 
 Currently, the DELVE observing works by independently scheduling observations for each of these survey components using the `-mode` option. To schedule a night in a specific mode
-
+```
 > schedule_night --mode wide 20190212; mv 20190212 20190212-wide
 > schedule_night --mode mc 20190212; mv 20190212 20190212-mc
 > schedule_night --mode deep 20190212; mv 20190212 20190212-deep
-
+```
 You can now choose which survey component to load depending on the observing conditions. The 
 
-Observation
+Observing
 -----------
 
 Once you are satisfied with the quality of the scheduling scripts,
