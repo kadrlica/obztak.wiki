@@ -88,14 +88,16 @@ the final scripts that you use into directories labeled by night. For
 example, I put the scripts that I planned to execute on 20190212 into
 'scripts/20190212'. Since I am paranoid, also write protect the
 scripts after I move them:
-
+```
 > mv 20190212 scripts/survey/
 > chmod a-w scripts/survey/20190212
+```
 
-To load a script into SISPI:
+To load a script into SISPI (more instructions [here](http://www.ctio.noao.edu/noao/content/Taking-Exposures-0)):
+```
 -> "Load Exposure Script" 
 -> "Choose File" 
 -> "/usr/remote/user/DECamObserver/ExposureScripts/User_scripts/2019A-0305"
 -> Double click on the night and script that you want to load.
-
+```
 You can keep any notes about observations under the 'notes' directory.
