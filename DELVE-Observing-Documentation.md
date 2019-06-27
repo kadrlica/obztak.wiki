@@ -17,8 +17,30 @@ This script should work with either bash (my favorite) or tcsh
 (default on observer2). If the script works, you should see '(delve)'
 prepended to your prompt.
 
-Scheduling
------------
+Automatic Scheduling
+--------------------
+
+DELVE has an automatic scheduling tool `auto-obztak` that is currently being tested. Ideally, you will be able to start `auto-obztak` at the beginning of the night and it will dynamically schedule the nights observing taking into account changing conditions (specifically the PSF and moon).
+
+To enable `auto-obztak` follow the setup instructions above and then type
+```
+> auto-obztak autoobs.conf -t 25 -k 6
+```
+Like most commands, `auto-obztak` has a help option that can be access with the `--help` option. From that option, we see that `-t 25` limits the maximum length of the queue to 25 minutes and `-k 6` schedules chunks of 6 minutes.
+
+When `auto-obztak` is called, it should print something like:
+```
+REMINDER: Press 'Enable Auto' on the SISPI Exposure Control tab
+Scheduler starting
+Waiting for AUTOOBS
+```
+At this point, move to the SISPI observer console and click the "Enable Auto" button on the "Exposure Control" tab. Once this is done, you should see `auto-obztak` being triggered to start scheduling exposures in the terminal window.
+
+
+Manual Scheduling
+-----------------
+
+You can also explicitly schedule chunks or entire nights of observing in advance. This is recommended while `auto-obztak` is still being the tested.
 
 You can schedule a full night using the 'schedule_night' tool:
 ```
