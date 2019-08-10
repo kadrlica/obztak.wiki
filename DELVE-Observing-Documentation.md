@@ -24,9 +24,9 @@ DELVE has an automatic scheduling tool `auto-obztak` that is currently being tes
 
 To enable `auto-obztak` follow the setup instructions above and then type
 ```
-> auto-obztak autoobs.conf -t 25 -k 6
+> auto-obztak autoobs.conf -t 15 -k 6
 ```
-Like most commands, `auto-obztak` has a help option that can be access with the `--help` option. From that option, we see that `-t 25` limits the maximum length of the queue to 25 minutes and `-k 6` schedules chunks of 6 minutes.
+Like most commands, `auto-obztak` has a help option that can be access with the `--help` option. From that option, we see that `-t 15` limits the maximum length of the queue to 15 minutes and `-k 6` schedules chunks of 6 minutes.
 
 When `auto-obztak` is called, it should print something like:
 ```
