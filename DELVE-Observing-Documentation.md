@@ -9,7 +9,7 @@ Setup
 
 To setup the DELVE observing tools, source the setup script:
 ```
-> ssh -X observer2
+> ssh -X DECamObserver@observer2.ctio.noao.edu
 > cd /user/DECamObserver/kadrlica/delve
 > source setup
 ```
