@@ -10,7 +10,7 @@ Setup
 To setup the DELVE observing tools, source the setup script:
 ```
 > ssh -X DECamObserver@observer2.ctio.noao.edu
-> screen -s obztak
+> screen -S obztak
 > cd /user/DECamObserver/kadrlica/delve
 > source setup
 ```
